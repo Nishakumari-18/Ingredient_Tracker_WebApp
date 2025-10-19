@@ -1,0 +1,235 @@
+ * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Segoe UI", Tahoma, sans-serif;
+    }
+
+    body {
+      background: #f4f6f9;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    h2 {
+      font-size: 28px;
+      text-align: center;
+      margin-bottom: 15px;
+      color: #2e7d32;
+    }
+
+    p {
+      font-size: 16px;
+      color: #555;
+    }
+
+    /* Navbar */
+    header {
+      background: #2e7d32;
+      color: white;
+      padding: 15px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header h1 {
+      font-size: 22px;
+    }
+
+    nav a {
+      color: white;
+      margin-left: 20px;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    /* Hero Section */
+    .hero {
+      text-align: center;
+      padding: 60px 20px;
+      background: linear-gradient(135deg, #e8f5e9, #f1f8e9);
+    }
+
+    .hero h2 {
+      font-size: 36px;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      font-size: 18px;
+    }
+
+    /* Upload Section */
+    .upload-section {
+      max-width: 900px;
+      margin: 40px auto;
+      background: #fff;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+      text-align: center;
+    }
+
+    .upload-box {
+      border: 2px dashed #bbb;
+      border-radius: 10px;
+      padding: 40px;
+      cursor: pointer;
+      margin-bottom: 20px;
+    }
+
+    .upload-box:hover {
+      border-color: #2e7d32;
+      background: #f9fff9;
+    }
+
+    .upload-box input {
+      display: none;
+    }
+
+    .upload-box label {
+      color: #2e7d32;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    button {
+      padding: 12px 24px;
+      background: #2e7d32;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: #256028;
+    }
+
+    /* Results */
+    .results {
+      max-width: 900px;
+      margin: 40px auto;
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 20px;
+    }
+
+    .card {
+      background: #fff;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    }
+
+    .card h3 {
+      color: #2e7d32;
+      margin-bottom: 10px;
+    }
+
+    .card pre {
+      font-size: 14px;
+      white-space: pre-wrap;
+      word-wrap: break-word;
+    }
+
+    /* Features Section */
+    .features {
+      padding: 50px 20px;
+      background: #fff;
+    }
+
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .feature {
+      background: #f9f9f9;
+      padding: 20px;
+      border-radius: 12px;
+      text-align: center;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    }
+
+    .feature h3 {
+      color: #2e7d32;
+      margin-bottom: 10px;
+    }
+
+    /* How It Works */
+    .how-it-works {
+      padding: 60px 20px;
+      background: #f1f8e9;
+    }
+
+    .steps {
+      max-width: 800px;
+      margin: auto;
+      display: grid;
+      gap: 20px;
+    }
+
+    .step {
+      background: #fff;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    }
+
+    /* Testimonials */
+    .testimonials {
+      padding: 60px 20px;
+      background: #fff;
+    }
+
+    .testimonials-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    .testimonial {
+      background: #f9f9f9;
+      padding: 20px;
+      border-radius: 12px;
+      font-style: italic;
+    }
+
+    /* FAQ */
+    .faq {
+      padding: 60px 20px;
+      background: #f1f8e9;
+    }
+
+    .faq-item {
+      max-width: 800px;
+      margin: auto;
+      margin-bottom: 20px;
+    }
+
+    .faq-item h4 {
+      color: #2e7d32;
+      margin-bottom: 8px;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+      background: #2e7d32;
+      color: white;
+    }
